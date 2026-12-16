@@ -17,7 +17,6 @@
 ## 🎒 준비물
 
 - [ ] Git 설치, GitHub 로그인 된 노트북
-- [ ] 9주차에 만든 프로필 README
 
 ---
 
@@ -48,7 +47,7 @@ git log --oneline --graph -n 20    # 최근 기록을 그림으로
 
 > 한 줄 소개를 여기에 적어 주세요.
 
-- GitHub: [@MY-ID](https://github.com/MY-ID) (9주차에 만든 프로필 README가 보이는 곳)
+- GitHub: [@MY-ID](https://github.com/MY-ID)
 - 졸업 앨범에 남길 한 단어:
 
 ## 📊 10주 돌아보기

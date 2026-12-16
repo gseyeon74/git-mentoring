@@ -2,6 +2,10 @@
 
 > Fork → Pull Request로 10주 동안 함께 배운 사람들
 
+![10주차 기념 피자 파티](./photo.jpg)
+
+*🍕 10주차 기념 피자 파티*
+
 ## 튜터
 
 - [이현진](./members/hgeniee.md) · [@hgeniee](https://github.com/hgeniee) · 오늘의 한 단어: **수료**
